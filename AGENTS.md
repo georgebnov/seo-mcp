@@ -1,5 +1,7 @@
 # Agent guide: seo-mcp
 
+Predict and preemptively address my criticisms.
+
 A stdio MCP server that reads SEO data, with 1 write: `submit_urls`. Python, uv, ruff, mypy, pytest. Run `just check` before each PR.
 
 ## Rules
